@@ -14,6 +14,7 @@ export default function ProjectTemplate({
                                             features = [],
                                             skills = [],
                                             imageUrl,
+                                            imageCaption,
                                             date,
                                             challenges,
                                             result,
@@ -82,9 +83,17 @@ export default function ProjectTemplate({
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ delay: 0.2 }}
-                        className="mb-12 rounded-lg overflow-hidden border border-primary/20 border-glow"
+                        className="mb-12"
                     >
-                        <img src={imageUrl} alt={title} className="w-full h-64 sm:h-80 object-cover" />
+                        <div className="rounded-lg overflow-hidden border border-primary/20 border-glow">
+                            <img src={imageUrl} alt={title} className="w-full h-64 sm:h-80 object-cover" />
+                        </div>
+                        {/* Légende sous l'image */}
+                        {imageCaption && (
+                            <p className="font-crimson text-sm text-muted-foreground text-center mt-3 italic">
+                                {imageCaption}
+                            </p>
+                        )}
                     </motion.div>
                 )}
 

@@ -36,12 +36,12 @@ export default function APropos() {
                                 {/* TODO: Remplace par ta vraie présentation pro — NE PAS dire "étudiant" (0 point à la grille) */}
                                 <p>
                                     <span className="text-primary font-semibold">Technicien supérieur en informatique</span> spécialisé
-                                    en développement web, je conçois des applications avec beaucoup de créativité.
+                                    en développement web, je crée des applications avec beaucoup de créativité.
                                 </p>
                                 <p>
                                     {/* TODO: Décris ton PPP — quel métier tu vises, pourquoi, quelle spécialisation */}
                                     Mon projet professionnel s'oriente vers le développement web full-stack, avec une
-                                    appétence particulière pour les interfaces utilisateur soignées et les architectures
+                                    motivation particulière pour les interfaces faciles à modifier et les architectures
                                     modernes (React, Symfony).
                                 </p>
                                 <p>
@@ -148,7 +148,6 @@ export default function APropos() {
                                 <li className="flex items-start gap-2"><span className="text-primary">◆</span> Éco-conception des interfaces web</li>
                                 <li className="flex items-start gap-2"><span className="text-primary">◆</span> Réduction de l'empreinte carbone numérique</li>
                                 <li className="flex items-start gap-2"><span className="text-primary">◆</span> Accessibilité et inclusion numérique (WCAG)</li>
-                                <li className="flex items-start gap-2"><span className="text-primary">◆</span> Cycle de vie des équipements informatiques</li>
                             </ul>
                         </RPGCard>
 
