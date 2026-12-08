@@ -1,20 +1,13 @@
-# Mon portfolio (frontend)
-
-Site React + Vite.
+# Mon portfolio
 
 ## Lancer le site en local
 
+Le site se trouve dans le sous-dossier `frontend`. Il faut lancer la commande depuis ce dossier, pas depuis la racine :
+
 ```
-npm install   # seulement la première fois
+cd frontend
+npm install   # seulement la première fois, ou si node_modules a été supprimé
 npm run dev
 ```
 
 Ouvre ensuite l'adresse affichée dans le terminal (en général http://localhost:5173).
-
-## Construire la version finale
-
-```
-npm run build
-```
-
-Les fichiers prêts à mettre en ligne sont générés dans le dossier `dist`.
